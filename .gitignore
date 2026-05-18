@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Keep the uploads folder but ignore its contents (except .gitkeep)
+uploads/*
+!uploads/.gitkeep
